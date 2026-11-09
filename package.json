@@ -2,11 +2,11 @@
   "name": "stellarsorter-frontend",
   "version": "0.1.0",
   "private": true,
-  "description": "StellarSorter — Next.js frontend for recruiter fee escrow on Stellar",
+  "description": "StellarSorter \u2014 Next.js frontend for recruiter fee escrow on Stellar",
   "scripts": {
-    "dev": "next dev --port 3001",
-    "build": "next build",
-    "start": "next start --port 3001",
+    "dev": "node init && next dev --port 3001",
+    "build": "node init && next build",
+    "start": "node init && next start --port 3001",
     "lint": "next lint",
     "test": "vitest run src/lib/utils/index.test.ts",
     "format": "prettier --write \"src/**/*.{ts,tsx,css}\""
